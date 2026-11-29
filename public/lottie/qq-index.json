@@ -1,0 +1,510 @@
+{
+  "source": "https://koishi.js.org/QFace/assets/qq_emoji/_index.json",
+  "count": 84,
+  "items": [
+    {
+      "name": "qq-5-5",
+      "emojiId": "5",
+      "describe": "/流泪",
+      "source": "assets/qq_emoji/5/lottie/5.json"
+    },
+    {
+      "name": "qq-181-181",
+      "emojiId": "181",
+      "describe": "/戳一戳",
+      "source": "assets/qq_emoji/181/lottie/181.json"
+    },
+    {
+      "name": "qq-311-311",
+      "emojiId": "311",
+      "describe": "/打call",
+      "source": "assets/qq_emoji/311/lottie/311.json"
+    },
+    {
+      "name": "qq-314-314",
+      "emojiId": "314",
+      "describe": "/仔细分析",
+      "source": "assets/qq_emoji/314/lottie/314.json"
+    },
+    {
+      "name": "qq-317-317",
+      "emojiId": "317",
+      "describe": "/菜汪",
+      "source": "assets/qq_emoji/317/lottie/317.json"
+    },
+    {
+      "name": "qq-318-318",
+      "emojiId": "318",
+      "describe": "/崇拜",
+      "source": "assets/qq_emoji/318/lottie/318.json"
+    },
+    {
+      "name": "qq-320-320",
+      "emojiId": "320",
+      "describe": "/庆祝",
+      "source": "assets/qq_emoji/320/lottie/320.json"
+    },
+    {
+      "name": "qq-337-337",
+      "emojiId": "337",
+      "describe": "/花朵脸",
+      "source": "assets/qq_emoji/337/lottie/337.json"
+    },
+    {
+      "name": "qq-338-338",
+      "emojiId": "338",
+      "describe": "/我想开了",
+      "source": "assets/qq_emoji/338/lottie/338.json"
+    },
+    {
+      "name": "qq-341-341",
+      "emojiId": "341",
+      "describe": "/打招呼",
+      "source": "assets/qq_emoji/341/lottie/341.json"
+    },
+    {
+      "name": "qq-342-342",
+      "emojiId": "342",
+      "describe": "/酸Q",
+      "source": "assets/qq_emoji/342/lottie/342.json"
+    },
+    {
+      "name": "qq-343-343",
+      "emojiId": "343",
+      "describe": "/我方了",
+      "source": "assets/qq_emoji/343/lottie/343.json"
+    },
+    {
+      "name": "qq-344-344",
+      "emojiId": "344",
+      "describe": "/大怨种",
+      "source": "assets/qq_emoji/344/lottie/344.json"
+    },
+    {
+      "name": "qq-346-346",
+      "emojiId": "346",
+      "describe": "/你真棒棒",
+      "source": "assets/qq_emoji/346/lottie/346.json"
+    },
+    {
+      "name": "qq-349-349",
+      "emojiId": "349",
+      "describe": "/坚强",
+      "source": "assets/qq_emoji/349/lottie/349.json"
+    },
+    {
+      "name": "qq-351-351",
+      "emojiId": "351",
+      "describe": "/敲敲",
+      "source": "assets/qq_emoji/351/lottie/351.json"
+    },
+    {
+      "name": "qq-360-360",
+      "emojiId": "360",
+      "describe": "/亲亲",
+      "source": "assets/qq_emoji/360/lottie/360.json"
+    },
+    {
+      "name": "qq-361-361",
+      "emojiId": "361",
+      "describe": "/狗狗笑哭",
+      "source": "assets/qq_emoji/361/lottie/361.json"
+    },
+    {
+      "name": "qq-363-363",
+      "emojiId": "363",
+      "describe": "/狗狗可怜",
+      "source": "assets/qq_emoji/363/lottie/363.json"
+    },
+    {
+      "name": "qq-364-364",
+      "emojiId": "364",
+      "describe": "/超级赞",
+      "source": "assets/qq_emoji/364/lottie/364.json"
+    },
+    {
+      "name": "qq-365-365",
+      "emojiId": "365",
+      "describe": "/狗狗生气",
+      "source": "assets/qq_emoji/365/lottie/365.json"
+    },
+    {
+      "name": "qq-367-367",
+      "emojiId": "367",
+      "describe": "/狗狗疑问",
+      "source": "assets/qq_emoji/367/lottie/367.json"
+    },
+    {
+      "name": "qq-371-371",
+      "emojiId": "371",
+      "describe": "/冒泡",
+      "source": "assets/qq_emoji/371/lottie/371.json"
+    },
+    {
+      "name": "qq-372-372",
+      "emojiId": "372",
+      "describe": "/气呼呼",
+      "source": "assets/qq_emoji/372/lottie/372.json"
+    },
+    {
+      "name": "qq-373-373",
+      "emojiId": "373",
+      "describe": "/忙",
+      "source": "assets/qq_emoji/373/lottie/373.json"
+    },
+    {
+      "name": "qq-375-375",
+      "emojiId": "375",
+      "describe": "/超级鼓掌",
+      "source": "assets/qq_emoji/375/lottie/375.json"
+    },
+    {
+      "name": "qq-377-377",
+      "emojiId": "377",
+      "describe": "/嗨",
+      "source": "assets/qq_emoji/377/lottie/377.json"
+    },
+    {
+      "name": "qq-378-378",
+      "emojiId": "378",
+      "describe": "/企鹅笑哭",
+      "source": "assets/qq_emoji/378/lottie/378.json"
+    },
+    {
+      "name": "qq-379-379",
+      "emojiId": "379",
+      "describe": "/企鹅流泪",
+      "source": "assets/qq_emoji/379/lottie/379.json"
+    },
+    {
+      "name": "qq-380-380",
+      "emojiId": "380",
+      "describe": "/真棒",
+      "source": "assets/qq_emoji/380/lottie/380.json"
+    },
+    {
+      "name": "qq-381-381",
+      "emojiId": "381",
+      "describe": "/路过",
+      "source": "assets/qq_emoji/381/lottie/381.json"
+    },
+    {
+      "name": "qq-382-382",
+      "emojiId": "382",
+      "describe": "/emo",
+      "source": "assets/qq_emoji/382/lottie/382.json"
+    },
+    {
+      "name": "qq-383-383",
+      "emojiId": "383",
+      "describe": "/企鹅爱心",
+      "source": "assets/qq_emoji/383/lottie/383.json"
+    },
+    {
+      "name": "qq-384-384",
+      "emojiId": "384",
+      "describe": "/晚安",
+      "source": "assets/qq_emoji/384/lottie/384.json"
+    },
+    {
+      "name": "qq-385-385",
+      "emojiId": "385",
+      "describe": "/太气了",
+      "source": "assets/qq_emoji/385/lottie/385.json"
+    },
+    {
+      "name": "qq-387-387",
+      "emojiId": "387",
+      "describe": "/太好笑",
+      "source": "assets/qq_emoji/387/lottie/387.json"
+    },
+    {
+      "name": "qq-388-388",
+      "emojiId": "388",
+      "describe": "/太头疼",
+      "source": "assets/qq_emoji/388/lottie/388.json"
+    },
+    {
+      "name": "qq-390-390",
+      "emojiId": "390",
+      "describe": "/太头秃",
+      "source": "assets/qq_emoji/390/lottie/390.json"
+    },
+    {
+      "name": "qq-391-391",
+      "emojiId": "391",
+      "describe": "/太沧桑",
+      "source": "assets/qq_emoji/391/lottie/391.json"
+    },
+    {
+      "name": "qq-395-395",
+      "emojiId": "395",
+      "describe": "/略略略",
+      "source": "assets/qq_emoji/395/lottie/395.json"
+    },
+    {
+      "name": "qq-397-397",
+      "emojiId": "397",
+      "describe": "/抛媚眼",
+      "source": "assets/qq_emoji/397/lottie/397.json"
+    },
+    {
+      "name": "qq-398-398",
+      "emojiId": "398",
+      "describe": "/超级ok",
+      "source": "assets/qq_emoji/398/lottie/398.json"
+    },
+    {
+      "name": "qq-400-400",
+      "emojiId": "400",
+      "describe": "/快乐",
+      "source": "assets/qq_emoji/400/lottie/400.json"
+    },
+    {
+      "name": "qq-402-402",
+      "emojiId": "402",
+      "describe": "/别说话",
+      "source": "assets/qq_emoji/402/lottie/402.json"
+    },
+    {
+      "name": "qq-403-403",
+      "emojiId": "403",
+      "describe": "/出去玩",
+      "source": "assets/qq_emoji/403/lottie/403.json"
+    },
+    {
+      "name": "qq-404-404",
+      "emojiId": "404",
+      "describe": "/闪亮登场",
+      "source": "assets/qq_emoji/404/lottie/404.json"
+    },
+    {
+      "name": "qq-405-405",
+      "emojiId": "405",
+      "describe": "/好运来",
+      "source": "assets/qq_emoji/405/lottie/405.json"
+    },
+    {
+      "name": "qq-407-407",
+      "emojiId": "407",
+      "describe": "/我听听",
+      "source": "assets/qq_emoji/407/lottie/407.json"
+    },
+    {
+      "name": "qq-408-408",
+      "emojiId": "408",
+      "describe": "/臭美",
+      "source": "assets/qq_emoji/408/lottie/408.json"
+    },
+    {
+      "name": "qq-409-409",
+      "emojiId": "409",
+      "describe": "/送你花花",
+      "source": "assets/qq_emoji/409/lottie/409.json"
+    },
+    {
+      "name": "qq-410-410",
+      "emojiId": "410",
+      "describe": "/么么哒",
+      "source": "assets/qq_emoji/410/lottie/410.json"
+    },
+    {
+      "name": "qq-412-412",
+      "emojiId": "412",
+      "describe": "/开心",
+      "source": "assets/qq_emoji/412/lottie/412.json"
+    },
+    {
+      "name": "qq-425-425",
+      "emojiId": "425",
+      "describe": "/求放过",
+      "source": "assets/qq_emoji/425/lottie/425.json"
+    },
+    {
+      "name": "qq-427-427",
+      "emojiId": "427",
+      "describe": "/偷感",
+      "source": "assets/qq_emoji/427/lottie/427.json"
+    },
+    {
+      "name": "qq-450-450",
+      "emojiId": "450",
+      "describe": "",
+      "source": "assets/qq_emoji/450/lottie/450.json"
+    },
+    {
+      "name": "qq-451-451",
+      "emojiId": "451",
+      "describe": "",
+      "source": "assets/qq_emoji/451/lottie/451.json"
+    },
+    {
+      "name": "qq-452-452",
+      "emojiId": "452",
+      "describe": "",
+      "source": "assets/qq_emoji/452/lottie/452.json"
+    },
+    {
+      "name": "qq-453-453",
+      "emojiId": "453",
+      "describe": "",
+      "source": "assets/qq_emoji/453/lottie/453.json"
+    },
+    {
+      "name": "qq-454-454",
+      "emojiId": "454",
+      "describe": "",
+      "source": "assets/qq_emoji/454/lottie/454.json"
+    },
+    {
+      "name": "qq-455-455",
+      "emojiId": "455",
+      "describe": "",
+      "source": "assets/qq_emoji/455/lottie/455.json"
+    },
+    {
+      "name": "qq-456-456",
+      "emojiId": "456",
+      "describe": "",
+      "source": "assets/qq_emoji/456/lottie/456.json"
+    },
+    {
+      "name": "qq-457-457",
+      "emojiId": "457",
+      "describe": "",
+      "source": "assets/qq_emoji/457/lottie/457.json"
+    },
+    {
+      "name": "qq-458-458",
+      "emojiId": "458",
+      "describe": "",
+      "source": "assets/qq_emoji/458/lottie/458.json"
+    },
+    {
+      "name": "qq-460-460",
+      "emojiId": "460",
+      "describe": "",
+      "source": "assets/qq_emoji/460/lottie/460.json"
+    },
+    {
+      "name": "qq-461-461",
+      "emojiId": "461",
+      "describe": "",
+      "source": "assets/qq_emoji/461/lottie/461.json"
+    },
+    {
+      "name": "qq-462-462",
+      "emojiId": "462",
+      "describe": "",
+      "source": "assets/qq_emoji/462/lottie/462.json"
+    },
+    {
+      "name": "qq-468-468",
+      "emojiId": "468",
+      "describe": "",
+      "source": "assets/qq_emoji/468/lottie/468.json"
+    },
+    {
+      "name": "qq-469-469",
+      "emojiId": "469",
+      "describe": "",
+      "source": "assets/qq_emoji/469/lottie/469.json"
+    },
+    {
+      "name": "qq-472-472",
+      "emojiId": "472",
+      "describe": "",
+      "source": "assets/qq_emoji/472/lottie/472.json"
+    },
+    {
+      "name": "qq-474-474",
+      "emojiId": "474",
+      "describe": "",
+      "source": "assets/qq_emoji/474/lottie/474.json"
+    },
+    {
+      "name": "qq-475-475",
+      "emojiId": "475",
+      "describe": "",
+      "source": "assets/qq_emoji/475/lottie/475.json"
+    },
+    {
+      "name": "qq-476-476",
+      "emojiId": "476",
+      "describe": "",
+      "source": "assets/qq_emoji/476/lottie/476.json"
+    },
+    {
+      "name": "qq-477-477",
+      "emojiId": "477",
+      "describe": "",
+      "source": "assets/qq_emoji/477/lottie/477.json"
+    },
+    {
+      "name": "qq-478-478",
+      "emojiId": "478",
+      "describe": "",
+      "source": "assets/qq_emoji/478/lottie/478.json"
+    },
+    {
+      "name": "qq-479-479",
+      "emojiId": "479",
+      "describe": "",
+      "source": "assets/qq_emoji/479/lottie/479.json"
+    },
+    {
+      "name": "qq-481-481",
+      "emojiId": "481",
+      "describe": "",
+      "source": "assets/qq_emoji/481/lottie/481.json"
+    },
+    {
+      "name": "qq-482-482",
+      "emojiId": "482",
+      "describe": "",
+      "source": "assets/qq_emoji/482/lottie/482.json"
+    },
+    {
+      "name": "qq-483-483",
+      "emojiId": "483",
+      "describe": "",
+      "source": "assets/qq_emoji/483/lottie/483.json"
+    },
+    {
+      "name": "qq-484-484",
+      "emojiId": "484",
+      "describe": "",
+      "source": "assets/qq_emoji/484/lottie/484.json"
+    },
+    {
+      "name": "qq-489-489",
+      "emojiId": "489",
+      "describe": "",
+      "source": "assets/qq_emoji/489/lottie/489.json"
+    },
+    {
+      "name": "qq-490-490",
+      "emojiId": "490",
+      "describe": "",
+      "source": "assets/qq_emoji/490/lottie/490.json"
+    },
+    {
+      "name": "qq-491-491",
+      "emojiId": "491",
+      "describe": "",
+      "source": "assets/qq_emoji/491/lottie/491.json"
+    },
+    {
+      "name": "qq-492-492",
+      "emojiId": "492",
+      "describe": "",
+      "source": "assets/qq_emoji/492/lottie/492.json"
+    },
+    {
+      "name": "qq-493-493",
+      "emojiId": "493",
+      "describe": "",
+      "source": "assets/qq_emoji/493/lottie/493.json"
+    }
+  ]
+}
