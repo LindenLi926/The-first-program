@@ -1,0 +1,16 @@
+{
+	"terminal.integrated.defaultProfile.windows": "Aemeath (pnpm ready)",
+	"terminal.integrated.profiles.windows": {
+		"Aemeath (pnpm ready)": {
+			"path": "powershell.exe",
+			"args": [
+				"-NoExit",
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-Command",
+				". '${workspaceFolder}\\activate.ps1'"
+			]
+		}
+	}
+}

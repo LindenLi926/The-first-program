@@ -14,26 +14,11 @@ const quickLinks = [
 	{ label: "关于", href: url("/about/") },
 ];
 
-const cardOrnaments = [
-	{
-		key: "dove",
-		src: url("/images/home-stickers/golden-dove.png"),
-		initialStyle:
-			"left: 14.3103%; top: -62.2141%; right: auto; bottom: auto;",
-	},
-	{
-		key: "cloud",
-		src: url("/images/home-stickers/golden-cloud.png"),
-		initialStyle:
-			"left: 58.2759%; top: 5.8809%; right: auto; bottom: auto;",
-	},
-	{
-		key: "cloud-stream",
-		src: url("/images/home-stickers/golden-cloud-stream.png"),
-		initialStyle:
-			"left: -10.8621%; top: 65.6188%; right: auto; bottom: auto;",
-	},
-];
+const cardOrnaments: {
+	key: string;
+	src: string;
+	initialStyle?: string;
+}[] = [];
 
 const socialLinks = [
 	...profileConfig.links,
@@ -45,7 +30,17 @@ const socialLinks = [
 	},
 ];
 
-const stickerImages = [
+type StickerImage = {
+	key: string;
+	src: string;
+	initialStyle?: string;
+	defaultStyle?: string;
+	nationalDayStyle?: string;
+	mobileStyle?: string;
+	mobileAnchor?: string;
+};
+
+const stickerImages: StickerImage[] = [
 	{
 		key: "quote",
 		src: url("/images/home-stickers/claudecode.webp"),
@@ -56,12 +51,6 @@ const stickerImages = [
 		initialStyle: "inset: 23.4649% auto auto 29.8958%;",
 		nationalDayStyle: "inset: 23.4649% auto auto 29.8958%;",
 		mobileAnchor: "home-wallpaper-card",
-	},
-	{
-		key: "coder",
-		src: url("/monthly-2026-08/loading-girl.webp"),
-		initialStyle: "inset: 83.320066% auto auto 18.718750%;",
-		mobileStyle: "inset: auto auto 3% 29.5%;",
 	},
 	{
 		key: "blonde",
@@ -76,57 +65,12 @@ const stickerImages = [
 		src: url("/images/home-stickers/dark-haired-girl.webp"),
 		initialStyle: "inset: 36.321820% auto auto 36.997969%;",
 	},
-	{
-		key: "pink-bows",
-		src: url("/images/home-stickers/pink-bows.webp"),
-		initialStyle: "inset: 85.879934% auto auto 67.690625%;",
-	},
-	{
-		key: "aqua-singer",
-		src: url("/images/home-stickers/aqua-singer.webp"),
-		initialStyle: "inset: 85.100877% auto auto 60.510937%;",
-	},
-	{
-		key: "blue-witch",
-		src: url("/images/home-stickers/blue-witch.webp"),
-		initialStyle: "inset: 84.791667% auto auto 28.275156%;",
-		mobileStyle: "inset: auto auto 3% 4.5%;",
-	},
-	{
-		key: "white-haired-reader",
-		src: url("/images/home-stickers/white-haired-reader.webp"),
-		initialStyle: "inset: 85.243092% auto auto 34.902135%;",
-	},
-	{
-		key: "brown-lightning",
-		src: url("/images/home-stickers/brown-lightning.webp"),
-		initialStyle: "inset: 84.653289% auto auto 74.681250%;",
-		mobileStyle: "inset: auto auto 3% 80.5%;",
-	},
-	{
-		key: "pink-cat",
-		src: url("/images/home-stickers/pink-cat.webp"),
-		initialStyle: "inset: 86.495175% auto auto 81.020312%;",
-	},
-	{
-		key: "bamboo-girl",
-		src: url("/images/home-stickers/bamboo-girl.webp"),
-		initialStyle: "inset: 86.281360% auto auto 53.490625%;",
-	},
-	{
-		key: "pink-uniform",
-		src: url("/images/home-stickers/pink-uniform.webp"),
-		initialStyle: "inset: 86.343640% auto auto 41.756979%;",
-	},
 ];
 
 // Keep the original assets, but ship a 360px rendition for these small stickers.
 // This remains sharp at 3x pixel density without downloading the full artwork.
 const stickerModules = import.meta.glob<ImageMetadata>(
-	[
-		"../../../public/images/home-stickers/*.webp",
-		"../../../public/monthly-2026-08/loading-girl.webp",
-	],
+	["../../../public/images/home-stickers/*.webp"],
 	{ import: "default" },
 );
 const optimizedStickers = await Promise.all(stickerImages.map(async (sticker) => {
@@ -152,13 +96,7 @@ const quoteSticker = optimizedStickers.find((sticker) => sticker.key === "quote"
 const floatingStickerImages = optimizedStickers.filter(
 	(sticker) => sticker.key !== "quote",
 );
-const mobileStickerKeys = [
-	"coder",
-	"blonde",
-	"brown-lightning",
-	"blue-witch",
-	"anniversary-77",
-];
+const mobileStickerKeys = ["blonde", "anniversary-77"];
 ---
 
 <div class="home-wallpaper-decor" data-home-wallpaper-decor>

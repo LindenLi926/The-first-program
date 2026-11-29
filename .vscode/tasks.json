@@ -1,0 +1,55 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "启动开发服务器",
+			"detail": "http://localhost:4321 · 按 Ctrl+C 停止",
+			"type": "shell",
+			"command": "${workspaceFolder}\\start-dev.cmd",
+			"options": { "cwd": "${workspaceFolder}" },
+			"presentation": {
+				"reveal": "always",
+				"panel": "dedicated",
+				"focus": true,
+				"clear": true
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "检查代码（改完跑一下）",
+			"detail": "TypeScript 检查配置字段有没有写错，有错会指出文件:行",
+			"type": "shell",
+			"command": "${workspaceFolder}\\start-dev.cmd -Validate",
+			"options": { "cwd": "${workspaceFolder}" },
+			"presentation": { "reveal": "always", "panel": "dedicated", "focus": true },
+			"problemMatcher": []
+		},
+		{
+			"label": "生产构建",
+			"detail": "生成 dist/ 静态文件，用于部署",
+			"type": "shell",
+			"command": "${workspaceFolder}\\start-dev.cmd -Build",
+			"options": { "cwd": "${workspaceFolder}" },
+			"presentation": { "reveal": "always", "panel": "dedicated", "focus": true },
+			"problemMatcher": []
+		},
+		{
+			"label": "环境检查",
+			"detail": "只检查 Node / pnpm / 端口占用，不启动",
+			"type": "shell",
+			"command": "${workspaceFolder}\\start-dev.cmd -Check",
+			"options": { "cwd": "${workspaceFolder}" },
+			"presentation": { "reveal": "always", "panel": "dedicated", "focus": true },
+			"problemMatcher": []
+		},
+		{
+			"label": "本地文章编辑器",
+			"detail": "http://localhost:4323 · Post Studio · 按 Ctrl+C 停止",
+			"type": "shell",
+			"command": "${workspaceFolder}\\start-dev.cmd -Studio",
+			"options": { "cwd": "${workspaceFolder}" },
+			"presentation": { "reveal": "always", "panel": "dedicated", "focus": true },
+			"problemMatcher": []
+		}
+	]
+}

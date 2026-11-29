@@ -259,23 +259,6 @@ html.is-page-transitioning #wallpaper-wrapper.homepage-fullscreen-decor {
 	opacity: 1 !important;
 }
 
-.home-wallpaper-card__ornament--dove {
-	top: -2rem;
-	left: clamp(-14rem, -12vw, -5.5rem);
-}
-
-.home-wallpaper-card__ornament--cloud {
-	--home-wallpaper-card-ornament-width: clamp(104px, 7.8vw, 150px);
-	top: 53%;
-	right: clamp(-6.5rem, -6vw, -3.5rem);
-}
-
-.home-wallpaper-card__ornament--cloud-stream {
-	--home-wallpaper-card-ornament-width: clamp(128px, 9vw, 164px);
-	bottom: -1.1rem;
-	left: clamp(-6rem, -7vw, -4.25rem);
-}
-
 .home-wallpaper-card::before {
 	position: absolute;
 	inset: 0;
@@ -814,30 +797,6 @@ html.is-page-transitioning #wallpaper-wrapper.homepage-fullscreen-decor {
 	filter: drop-shadow(0 7px 10px rgba(28, 22, 28, 0.27));
 }
 
-.home-wallpaper-sticker--coder {
-	--home-wallpaper-sticker-delay: 570ms;
-	--home-wallpaper-sticker-rotation: 3deg;
-	top: 43%;
-	right: 5%;
-	width: min(150px, 7.8125vw, 16.447368vh);
-	transform: rotate(var(--home-wallpaper-sticker-rotation));
-}
-
-.home-wallpaper-sticker--coder img {
-	max-height: none;
-	object-fit: contain;
-}
-
-.no-banner-layout #wallpaper-wrapper.wallpaper-fullscreen
-	.home-wallpaper-decor__stickers
-	.home-wallpaper-sticker--coder
-	img {
-	width: 100% !important;
-	height: auto !important;
-	max-height: none !important;
-	object-fit: contain !important;
-}
-
 .home-wallpaper-sticker--blonde {
 	--home-wallpaper-sticker-delay: 625ms;
 	--home-wallpaper-sticker-rotation: 4deg;
@@ -853,78 +812,6 @@ html.is-page-transitioning #wallpaper-wrapper.homepage-fullscreen-decor {
 	top: 28%;
 	left: 2%;
 	width: min(105px, 5.46875vw, 11.513158vh);
-	transform: rotate(var(--home-wallpaper-sticker-rotation));
-}
-
-.home-wallpaper-sticker--pink-bows {
-	--home-wallpaper-sticker-delay: 735ms;
-	--home-wallpaper-sticker-rotation: -4deg;
-	top: 14%;
-	left: 20%;
-	width: min(92px, 4.791667vw, 10.087719vh);
-	transform: rotate(var(--home-wallpaper-sticker-rotation));
-}
-
-.home-wallpaper-sticker--aqua-singer {
-	--home-wallpaper-sticker-delay: 790ms;
-	--home-wallpaper-sticker-rotation: 5deg;
-	top: 14%;
-	right: 2%;
-	width: min(96px, 5vw, 10.526316vh);
-	transform: rotate(var(--home-wallpaper-sticker-rotation));
-}
-
-.home-wallpaper-sticker--blue-witch {
-	--home-wallpaper-sticker-delay: 845ms;
-	--home-wallpaper-sticker-rotation: -5deg;
-	top: 58%;
-	left: 2%;
-	width: min(98px, 5.104167vw, 10.745614vh);
-	transform: rotate(var(--home-wallpaper-sticker-rotation));
-}
-
-.home-wallpaper-sticker--white-haired-reader {
-	--home-wallpaper-sticker-delay: 900ms;
-	--home-wallpaper-sticker-rotation: 4deg;
-	top: 72%;
-	left: 21%;
-	width: min(96px, 5vw, 10.526316vh);
-	transform: rotate(var(--home-wallpaper-sticker-rotation));
-}
-
-.home-wallpaper-sticker--brown-lightning {
-	--home-wallpaper-sticker-delay: 955ms;
-	--home-wallpaper-sticker-rotation: -4deg;
-	top: 71%;
-	right: 3%;
-	width: min(100px, 5.208333vw, 10.964912vh);
-	transform: rotate(var(--home-wallpaper-sticker-rotation));
-}
-
-.home-wallpaper-sticker--pink-cat {
-	--home-wallpaper-sticker-delay: 1010ms;
-	--home-wallpaper-sticker-rotation: -4deg;
-	top: 36%;
-	left: 20%;
-	width: min(88px, 4.583333vw, 9.649123vh);
-	transform: rotate(var(--home-wallpaper-sticker-rotation));
-}
-
-.home-wallpaper-sticker--bamboo-girl {
-	--home-wallpaper-sticker-delay: 1065ms;
-	--home-wallpaper-sticker-rotation: 4deg;
-	top: 36%;
-	right: 20%;
-	width: min(88px, 4.583333vw, 9.649123vh);
-	transform: rotate(var(--home-wallpaper-sticker-rotation));
-}
-
-.home-wallpaper-sticker--pink-uniform {
-	--home-wallpaper-sticker-delay: 1120ms;
-	--home-wallpaper-sticker-rotation: -3deg;
-	top: 73%;
-	left: 40%;
-	width: min(90px, 4.6875vw, 9.868421vh);
 	transform: rotate(var(--home-wallpaper-sticker-rotation));
 }
 
@@ -1032,30 +919,8 @@ html.is-page-transitioning #wallpaper-wrapper.homepage-fullscreen-decor {
 		padding: 1.7rem 1rem 0;
 	}
 
-	.home-wallpaper-card__ornament--cloud,
-	.home-wallpaper-card__ornament--cloud-stream,
-	.home-wallpaper-card__ornament--dove {
-		display: none;
-	}
-
 	.home-wallpaper-card__ornament {
 		--home-wallpaper-card-ornament-width: clamp(78px, 23vw, 102px);
-	}
-
-	.home-wallpaper-card__ornament--dove {
-		top: -2.8rem;
-		left: -0.25rem;
-	}
-
-	.home-wallpaper-card__ornament--cloud {
-		top: auto;
-		right: -0.5rem;
-		bottom: -1.9rem;
-	}
-
-	.home-wallpaper-card__ornament--cloud-stream {
-		bottom: -2.9rem;
-		left: -0.4rem;
 	}
 
 	.home-wallpaper-card::after {
@@ -1131,10 +996,7 @@ html.is-page-transitioning #wallpaper-wrapper.homepage-fullscreen-decor {
 		width: clamp(44px, 14vw, 64px);
 	}
 
-	.home-wallpaper-sticker--blue-witch,
-	.home-wallpaper-sticker--coder,
-	.home-wallpaper-sticker--blonde,
-	.home-wallpaper-sticker--brown-lightning {
+	.home-wallpaper-sticker--blonde {
 		--home-wallpaper-sticker-rotation: 0deg;
 	}
 

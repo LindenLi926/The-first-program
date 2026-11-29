@@ -6,10 +6,10 @@ const SITE_LANG = "zh_CN";
 
 export const siteConfig: SiteConfig = {
 	// 站点标题
-	title: "Aemeath",
+	title: "林·尘湘",
 
 	// 站点副标题
-	subtitle: "请填写自己的站点副标题",
+	subtitle: "这是一个副标题。",
 
 	// Aemeath 主题版本
 	themeVersion: "V4.3.0",
@@ -51,25 +51,25 @@ export const siteConfig: SiteConfig = {
 		// 是否开启卡片边框和阴影，开启后让网站更有立体感
 		border: true,
 		// 是否让卡片风格跟随主题色相
-		followTheme: false,
+		followTheme: true,
 	},
 
 	// Favicon 配置
 	favicon: [
 		{
-			src: "/favicon/xiaoai-avatar-512.png?v=20261028",
+			src: "/favicon/avatar-512.png?v=20261129d",
 			sizes: "512x512",
 		},
 		{
-			src: "/favicon/xiaoai-avatar-192.png?v=20261028",
+			src: "/favicon/avatar-192.png?v=20261129d",
 			sizes: "192x192",
 		},
 		{
-			src: "/favicon/xiaoai-avatar-180.png?v=20261028",
+			src: "/favicon/avatar-180.png?v=20261129d",
 			sizes: "180x180",
 		},
 		{
-			src: "/favicon/xiaoai-avatar-32.png?v=20261028",
+			src: "/favicon/avatar-32.png?v=20261129d",
 			sizes: "32x32",
 		},
 	],
@@ -84,11 +84,11 @@ export const siteConfig: SiteConfig = {
 		// 4. 网络图片: { type: "url", value: "https://example.com/logo.png", alt: "Logo" }
 		logo: {
 			type: "image",
-			value: "/assets/ai-xiaoai-avatar.png?v=20261028",
-			alt: "Aemeath",
+			value: "/assets/avatar.webp?v=2",
+			alt: "林·尘湘",
 		},
 		// 导航栏标题
-		title: "Aemeath",
+		title: "林·尘湘",
 		// 全宽导航栏，导航栏是否占满屏幕宽度
 		widthFull: false,
 		// 导航菜单对齐方式，left：左对齐，center：居中
@@ -100,7 +100,7 @@ export const siteConfig: SiteConfig = {
 	},
 
 	// 站点开始日期，用于统计运行天数
-	siteStartDate: "2026-01-01",
+	siteStartDate: "2026-11-28",
 
 	// 站点时区（IANA 时区字符串），用于格式化bangumi、rss里的构建日期时间等等..
 	// 示例："Asia/Shanghai", "UTC", 如果为空，则按照构建服务器的时区进行时区转换
@@ -115,11 +115,11 @@ export const siteConfig: SiteConfig = {
 		// 留言板页面开关，需要配置评论系统
 		guestbook: true,
 		// 番组计划页面开关，含追番、游戏、书籍和音乐
-		bangumi: true,
+		bangumi: false,
 		// 相册页面开关
 		gallery: true,
 		// 追番页面开关
-		anime: true,
+		anime: false,
 	},
 
 	// 分类导航栏开关，在首页和归档页顶部显示分类快捷导航
@@ -137,7 +137,7 @@ export const siteConfig: SiteConfig = {
 		// 是否在文章列表中显示标签
 		showTags: true,
 		// 文章列表中最多显示的标签数量
-		tagCount: 2,
+		tagCount: 3,
 		// 文章简介显示行数，设为 0 则不截断
 		descriptionLines: 2,
 		// 文章卡片底部统计和发布日期是否显示图标
