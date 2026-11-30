@@ -1,11 +1,11 @@
 ---
-title: 复刻成功：Aemeath 在本机跑起来了
+title: 复刻成功：第一个网站初步搭建出来了
 published: 2026-11-28
 description: 从克隆到构建的完整验证记录，附构建耗时与常见告警说明。
 image: /assets/images/wallpaper/爱弥斯 飞行雪绒应援企划活动壁纸-10k.webp
 imageColor: "#4a67d6"
-tags: [Astro, 建站]
-category: 日常
+tags: [学习, 建站]
+category: 维护日志
 draft: false
 lang: ''
 pinned: true
