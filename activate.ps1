@@ -24,7 +24,7 @@ if (-not (Get-Command pnpm -ErrorAction SilentlyContinue)) {
 $env:npm_config_node_linker = 'hoisted'
 
 # Git（桌面便携版 MinGit）
-$minGit = 'C:\Users\Brony\Desktop\MinGit\cmd'
+$minGit = 'C:\Users\Brony\Desktop\工具箱\MinGit\cmd'
 if ((Test-Path (Join-Path $minGit 'git.exe')) -and ($env:PATH -notlike "*$minGit*")) {
 	$env:PATH = "$minGit;$env:PATH"
 }
